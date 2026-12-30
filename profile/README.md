@@ -11,4 +11,8 @@ Open source cloud infrastructure in Terraform. Each project says what it costs, 
 | --- | --- |
 | [lombello-foundation](https://github.com/lombello-tech/lombello-foundation) | An AWS foundation for small organizations: accounts created from Git, a network with free IPv6 egress by default, and a disposable lab |
 
+We report the addresses that attack our sites:
+
+<a href="https://www.abuseipdb.com/user/298132"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.abuseipdb.com/contributor/298132.svg?theme=dark"><img src="https://www.abuseipdb.com/contributor/298132.svg" alt="IP addresses we reported on AbuseIPDB" width="160" height="40"></picture></a>
+
 Maintained by [Caio Barbieri](https://github.com/caiolombello). Found a vulnerability? [Report it privately](https://github.com/lombello-tech/.github/blob/main/SECURITY.md).
